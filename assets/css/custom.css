@@ -464,59 +464,73 @@ a:hover, a:active {
 /*
     8. Skills
 */
-.skill-card {
-  height: 100%;
-  padding: 28px 28px 14px;
+.skill-group + .skill-group {
+  margin-top: 40px;
+}
+
+.skill-group-title {
+  margin-bottom: 18px;
+  color: var(--accent-strong);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.skill-group-title.muted {
+  color: var(--muted);
+}
+
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+@media (min-width: 992px) {
+  .skill-grid {
+    grid-template-columns: repeat(10, 1fr);
+    gap: 14px;
+  }
+}
+
+.skill-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 22px 12px 18px;
   background-color: #fff;
   border: 1px solid var(--border);
   border-radius: var(--radius);
   box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
-.skill-card h3 {
-  margin-bottom: 4px;
-  font-size: 20px;
-  font-weight: 500;
+.skill-tile:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow-md);
 }
 
-.progress-wrapper {
-  margin: 18px 0;
+.skill-tile img {
+  width: 40px;
+  height: 40px;
+  transition: transform 0.25s ease;
 }
 
-.progress-wrapper .caption {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
+.skill-tile:hover img {
+  transform: scale(1.12);
+}
+
+.skill-tile span {
   color: var(--heading);
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 600;
-}
-
-.progress-wrapper .value {
-  color: var(--muted);
-  font-size: 13px;
-  font-weight: 500;
-  font-variant-numeric: tabular-nums;
-}
-
-.theme-green .progress {
-  margin-top: 8px;
-  height: 8px;
-  border: 0;
-  background-color: #e3e7ee;
-  box-shadow: none;
-}
-
-.theme-green .progress-bar {
-  background-color: var(--accent);
-  background-image: linear-gradient(90deg, #a5d95c 0%, #7cb82f 100%);
-  transform-origin: left center;
-  transition: transform 1.1s cubic-bezier(0.2, 0.8, 0.2, 1) 0.15s;
-}
-
-/* Bars grow once WOW reveals their wrapper */
-.has-wow .progress-wrapper:not(.revealed) .progress-bar {
-  transform: scaleX(0);
+  text-align: center;
 }
 
 /*
