@@ -741,6 +741,11 @@ a:hover, a:active {
   transition: transform 0.5s ease;
 }
 
+/* Wide store graphics: keep the left side, where the name is */
+.work-thumb.left img {
+  object-position: left center;
+}
+
 /* Logos: show them whole instead of cropping */
 .work-thumb.contain img {
   padding: 28px;

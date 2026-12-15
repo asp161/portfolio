@@ -269,7 +269,7 @@
     }
 
     .jobs li + li {
-      margin-top: 24pt;
+      margin-top: 10pt;
     }
 
     .jobs li::before {
@@ -277,7 +277,7 @@
     }
 
     .jobs h3 {
-      margin: 0 0 7.7pt;
+      margin: 0 0 3pt;
       font: 700 11.3pt/16pt 'Lato', sans-serif;
       letter-spacing: 0.3pt;
     }
@@ -288,9 +288,27 @@
     }
 
     .jobs .text {
-      margin: 9pt 0 0;
+      margin: 5pt 0 0;
       line-height: 14pt;
       text-align: justify;
+    }
+
+    .projects {
+      margin-top: 13pt;
+      line-height: 14pt;
+      text-align: justify;
+    }
+
+    .projects li {
+      padding-left: 19.2pt;
+    }
+
+    .projects li + li {
+      margin-top: 5pt;
+    }
+
+    .projects li::before {
+      top: 5.2pt;
     }
 
     /* On screen, show the sheet centred on a grey desk */
@@ -349,8 +367,9 @@
         <h2>Habilidades</h2>
         <ul class="bullets skills">
           <li>Angular, TypeScript, JavaScript, Ionic, HTML, CSS</li>
-          <li>PHP, MySQL, WordPress, Omeka</li>
-          <li>C, C++, Java (Android Studio)</li>
+          <li>Node.js, PostgreSQL, Docker</li>
+          <li>Kotlin (Compose), Godot, Astro</li>
+          <li>C, C++, Java, PHP, MySQL</li>
           <li>Git, Scrum, seguridad web</li>
           <li>Resolución de problemas</li>
           <li>Trabajo en equipo</li>
@@ -364,7 +383,7 @@
             <h3>Ingeniería Multimedia</h3>
             <p>Universidad de Alicante · 2020-2026</p>
             <p>TFG: MoodFlow · <b>Nota: 10/10</b></p>
-            <p>App móvil con Ionic y Angular</p>
+            <p>Plataforma para psicólogos</p>
           </li>
           <li>
             <h3>Bachillerato Científico Técnico</h3>
@@ -378,7 +397,7 @@
     <div class="main">
       <section>
         <h2>Acerca de mí</h2>
-        <p class="about">Ingeniero Multimedia y desarrollador frontend especializado en Angular y TypeScript. Hoy desarrollo aplicaciones web en Volkswagen Digital:Hub. Durante la carrera profundicé en ciberseguridad, por lo que cuido que lo que construyo sea seguro, accesible y agradable de usar.</p>
+        <p class="about">Ingeniero Multimedia y desarrollador frontend especializado en Angular y TypeScript. Durante la carrera profundicé en ciberseguridad, por lo que cuido que lo que construyo sea seguro, accesible y agradable de usar.</p>
       </section>
 
       <section>
@@ -386,22 +405,27 @@
         <ul class="bullets jobs">
           <li>
             <h3>Frontend Developer</h3>
-            <p class="meta">Empresa Volkswagen Digital:Hub</p>
-            <p class="meta">Julio 2025 – Actualidad</p>
-            <p class="text">Desarrollo aplicaciones web con Angular y TypeScript para soluciones digitales del sector de la automoción, implementando interfaces responsivas y arquitecturas frontend modernas.</p>
+            <p class="meta">Volkswagen Digital:Hub · Julio 2025 – Actualidad</p>
+            <p class="text">Desarrollo aplicaciones web con Angular y TypeScript para soluciones digitales del sector de la automoción, con interfaces responsivas y arquitecturas frontend modernas.</p>
           </li>
           <li>
             <h3>Angular Developer (Prácticas)</h3>
-            <p class="meta">Empresa NTT DATA</p>
-            <p class="meta">Enero 2025 – Mayo 2025</p>
-            <p class="text">Durante mis prácticas participé en el desarrollo de aplicaciones web con Angular y TypeScript, colaborando con equipos multidisciplinares bajo la metodología Scrum. Implementé interfaces responsivas y accesibles siguiendo buenas prácticas de frontend y participé en revisiones de código y resolución de errores.</p>
+            <p class="meta">NTT DATA · Enero 2025 – Mayo 2025</p>
+            <p class="text">Desarrollo de aplicaciones web con Angular y TypeScript en equipos multidisciplinares con Scrum: interfaces responsivas y accesibles, revisiones de código y resolución de errores.</p>
           </li>
           <li>
             <h3>Cajero / Reponedor</h3>
-            <p class="meta">Empresa Consum</p>
-            <p class="meta">Veranos de 2022 y 2023</p>
-            <p class="text">Atención al cliente en caja, gestión de pagos y cobros y reposición de productos en tienda.</p>
+            <p class="meta">Consum · Veranos de 2022 y 2023</p>
           </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Proyectos personales</h2>
+        <ul class="bullets projects">
+          <li><b>MoodFlow</b>: mi TFG, que he seguido desarrollando; hoy conecta pacientes y psicólogos (Angular, Node.js, PostgreSQL). <a href="https://moodflowtest.duckdns.org/">Demo online</a>.</li>
+          <li><b>TorreMar</b>: web de reservas en seis idiomas con pago online (Astro, Cloudflare, Stripe). <a href="https://torremarsanjuan.com/">torremarsanjuan.com</a>.</li>
+          <li><b>Brisadoku</b>: juego de lógica publicado en <a href="https://play.google.com/store/apps/details?id=com.asp161.brisadoku">Google Play</a> (Godot). <b>Clavijapp</b>: afinador de guitarra para Android (Kotlin, Compose).</li>
         </ul>
       </section>
     </div>
